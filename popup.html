@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Financial Register Finder</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <img src="icons/48.png" alt="" width="28" height="28">
+    <div>
+      <h1>Financial Register Finder</h1>
+      <p id="host">Reading the page</p>
+    </div>
+  </header>
+
+  <main id="main" aria-live="polite">
+    <p class="note" id="message" hidden></p>
+
+    <section id="file" hidden>
+      <h2>License file of this site</h2>
+      <div id="file-body"></div>
+    </section>
+
+    <section id="companies" hidden>
+      <h2>Companies named here</h2>
+      <ul id="company-list"></ul>
+      <p class="note" id="company-none" hidden>This page names no company. The name is usually in the terms of use, the privacy policy or at the bottom of the site.</p>
+      <div id="numbers" hidden>
+        <h3>Numbers, press one to copy it</h3>
+        <div id="number-list"></div>
+      </div>
+      <button type="button" class="wide" id="deeper" hidden>Look in the legal pages of this site</button>
+      <p class="note" id="deeper-note" hidden></p>
+    </section>
+
+    <section id="registers" hidden>
+      <h2>Registers to check</h2>
+      <ul id="register-list"></ul>
+      <p class="note" id="register-none" hidden>This page names no regulator. Choose the country where the firm says it is licensed.</p>
+      <div class="pick">
+        <label for="place">Registers of other countries</label>
+        <select id="place"></select>
+        <a id="place-open" class="btn" target="_blank" rel="noopener noreferrer" hidden>Open</a>
+      </div>
+      <p class="note" id="place-lists" hidden></p>
+    </section>
+
+    <section id="compare" hidden>
+      <h2>What to compare in the register</h2>
+      <ol>
+        <li>The legal name and the number are the same.</li>
+        <li>The license is active and covers the service you want.</li>
+        <li>The website in the register is the one you are on. A clone copies all the rest.</li>
+      </ol>
+    </section>
+  </main>
+
+  <footer>
+    <p>The search runs in your browser and sends no data. It does not tell you whether a firm is safe.</p>
+    <p><a href="https://prifinance.com/registration/register-finder/" target="_blank" rel="noopener">Help and privacy</a> <span>Made by Prifinance</span></p>
+  </footer>
+
+  <script src="registers.js"></script>
+  <script src="finder.js"></script>
+  <script src="licensefile.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

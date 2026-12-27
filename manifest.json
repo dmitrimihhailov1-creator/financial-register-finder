@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Financial Register Finder",
+  "version": "1.0.0",
+  "description": "Finds the company behind a crypto or payment website and opens the official register where you can check its license.",
+  "author": "Prifinance",
+  "homepage_url": "https://prifinance.com/registration/register-finder/",
+  "action": {
+    "default_title": "Find the company and its register",
+    "default_popup": "popup.html",
+    "default_icon": { "16": "icons/16.png", "32": "icons/32.png", "48": "icons/48.png", "128": "icons/128.png" }
+  },
+  "icons": { "16": "icons/16.png", "32": "icons/32.png", "48": "icons/48.png", "128": "icons/128.png" },
+  "permissions": ["activeTab", "scripting"],
+  "minimum_chrome_version": "103"
+}
